@@ -1,0 +1,22 @@
+h2 {
+    text-align: center;
+    color: white;
+}
+
+ol {
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    color: rgb(10, 174, 86);
+    background-color: rgb(227, 219, 227);
+}
